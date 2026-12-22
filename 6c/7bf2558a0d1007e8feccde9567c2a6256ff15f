@@ -1,0 +1,39 @@
+.gitignore
+  s_f7a96681affe9e::t_3012a4a5ac00b5 1-33
+README.md
+  s_f7a96681affe9e::t_531c28c423d8c5 1-54
+index.html
+  s_f7a96681affe9e::t_ad2c097e075a82 1-17
+package.json
+  s_f7a96681affe9e::t_0524d15ef727a3 1-21
+public/favicon.svg
+  s_f7a96681affe9e::t_238aab28652c9b 1-4
+src/App.jsx
+  s_f7a96681affe9e::t_474c2d8de4666f 1-24
+src/App.module.css
+  s_f7a96681affe9e::t_82d321672825b9 1-50
+src/main.jsx
+  s_f7a96681affe9e::t_62e51e6037acd9 1-11
+src/styles/reset.css
+  s_f7a96681affe9e::t_3c517d02910484 1-42
+src/styles/tokens.css
+  s_f7a96681affe9e::t_2321aca26d62ed 1-49
+vite.config.js
+  s_f7a96681affe9e::t_6cedb053d2a382 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6c7bf2558a0d1007e8feccde9567c2a6256ff15f",
+  "prompts": {},
+  "sessions": {
+    "s_f7a96681affe9e": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d7b6570c8ffeicyqXnSSyHOqrl",
+        "model": "claude-sonnet-5.5"
+      },
+      "human_author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
