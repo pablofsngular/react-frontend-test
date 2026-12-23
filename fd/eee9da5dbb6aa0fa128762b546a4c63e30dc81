@@ -1,0 +1,20 @@
+src/domain/filterProducts.js
+  h_c89805fee5e5dd 1-30
+src/ui/components/SearchBar/SearchBar.jsx
+  h_c89805fee5e5dd 1-52
+src/ui/components/SearchBar/SearchBar.module.css
+  h_c89805fee5e5dd 1-86
+src/ui/pages/ProductListPage/ProductListPage.jsx
+  h_c89805fee5e5dd 1-2,4,16-24,32-37,41-46,70-79,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fdeee9da5dbb6aa0fa128762b546a4c63e30dc81",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
