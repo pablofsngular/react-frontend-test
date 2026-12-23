@@ -1,0 +1,26 @@
+src/ui/components/ProductDescription/ProductDescription.jsx
+  h_c89805fee5e5dd 1-48
+src/ui/components/ProductDescription/ProductDescription.module.css
+  h_c89805fee5e5dd 1-103
+src/ui/components/ProductImage/ProductImage.jsx
+  h_c89805fee5e5dd 1-24
+src/ui/components/ProductImage/ProductImage.module.css
+  h_c89805fee5e5dd 1-35
+src/ui/hooks/useProductDetail.js
+  h_c89805fee5e5dd 1-86
+src/ui/pages/ProductDetailPage/ProductDetailPage.jsx
+  h_c89805fee5e5dd 1-75
+src/ui/pages/ProductDetailPage/ProductDetailPage.module.css
+  h_c89805fee5e5dd 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1f8e794985de76b14fcb942306439d5862dd3e32",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
