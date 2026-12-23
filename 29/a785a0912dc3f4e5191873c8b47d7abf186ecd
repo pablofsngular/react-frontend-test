@@ -1,0 +1,20 @@
+src/domain/product.js
+  h_c89805fee5e5dd 1-129
+src/infrastructure/api/cartApi.js
+  h_c89805fee5e5dd 1-33
+src/infrastructure/api/productApi.js
+  h_c89805fee5e5dd 1-28
+src/infrastructure/http/httpClient.js
+  h_c89805fee5e5dd 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29a785a0912dc3f4e5191873c8b47d7abf186ecd",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
