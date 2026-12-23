@@ -1,0 +1,18 @@
+src/domain/product.test.js
+  h_c89805fee5e5dd 1-59
+src/infrastructure/cache/ttlCache.test.js
+  h_c89805fee5e5dd 1-144
+src/infrastructure/repositories/productRepository.test.js
+  h_c89805fee5e5dd 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a9be1554bd043297fb89510f647a1facc91159a0",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
