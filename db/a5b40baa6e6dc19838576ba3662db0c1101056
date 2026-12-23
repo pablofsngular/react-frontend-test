@@ -1,0 +1,34 @@
+src/App.jsx
+  h_c89805fee5e5dd 1-2,7-9,11-20
+src/App.module.css
+  h_c89805fee5e5dd 31-36
+src/App.test.jsx
+  h_c89805fee5e5dd 6,10
+src/infrastructure/cache/ttlCache.js
+  h_c89805fee5e5dd 5-10
+src/state/CartContext.jsx
+  h_c89805fee5e5dd 1-90
+src/state/cartContextObject.js
+  h_c89805fee5e5dd 1-3
+src/state/cartStorage.js
+  h_c89805fee5e5dd 1-116
+src/state/index.js
+  h_c89805fee5e5dd 1-7
+src/state/useCart.js
+  h_c89805fee5e5dd 1-12
+src/ui/components/Header/Header.jsx
+  h_c89805fee5e5dd 1-70
+src/ui/components/Header/Header.module.css
+  h_c89805fee5e5dd 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dba5b40baa6e6dc19838576ba3662db0c1101056",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
