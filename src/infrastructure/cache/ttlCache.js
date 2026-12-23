@@ -2,8 +2,12 @@ export const ONE_HOUR_MS = 60 * 60 * 1000;
 
 function resolveDefaultStorage() {
   try {
-    if (typeof globalThis !== 'undefined' && globalThis.localStorage) {
-      return globalThis.localStorage;
+    if (
+      typeof window !== 'undefined' &&
+      window.localStorage &&
+      typeof window.localStorage.getItem === 'function'
+    ) {
+      return window.localStorage;
     }
   } catch {
     // Access to localStorage can throw in restricted browser contexts.
