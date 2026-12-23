@@ -1,0 +1,18 @@
+src/ui/components/ProductActions/ProductActions.jsx
+  h_c89805fee5e5dd 1-174
+src/ui/components/ProductActions/ProductActions.module.css
+  h_c89805fee5e5dd 1-137
+src/ui/pages/ProductDetailPage/ProductDetailPage.jsx
+  h_c89805fee5e5dd 2,71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a0828bf971de96555153b8932ded031251cd12b9",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
