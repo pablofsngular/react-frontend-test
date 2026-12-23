@@ -1,4 +1,7 @@
+import { useMemo, useState } from 'react';
+import { filterProducts } from '../../../domain/filterProducts.js';
 import { ProductCard } from '../../components/ProductCard/ProductCard.jsx';
+import { SearchBar } from '../../components/SearchBar/SearchBar.jsx';
 import {
   CatalogSkeleton,
   StateFeedback,
@@ -10,6 +13,15 @@ export function ProductListPage({ repository }) {
   const { products, isLoading, isSlowLoad, error, reload } = useProducts({
     repository,
   });
+  const [query, setQuery] = useState('');
+
+  const filteredProducts = useMemo(
+    () => filterProducts(products, query),
+    [products, query],
+  );
+
+  const trimmedQuery = query.trim();
+  const isFiltering = trimmedQuery.length > 0;
 
   return (
     <section className={styles.page} aria-label="Listado de productos">
@@ -17,13 +29,21 @@ export function ProductListPage({ repository }) {
         <div className={styles.headingGroup}>
           <h1 className={styles.title}>Catálogo de dispositivos</h1>
           {!isLoading && !error && (
-            <p className={styles.counter}>
-              {products.length === 1
-                ? '1 dispositivo disponible'
-                : `${products.length} dispositivos disponibles`}
+            <p className={styles.counter} aria-live="polite">
+              {isFiltering
+                ? `Mostrando ${filteredProducts.length} de ${products.length} dispositivos`
+                : products.length === 1
+                  ? '1 dispositivo disponible'
+                  : `${products.length} dispositivos disponibles`}
             </p>
           )}
         </div>
+
+        <SearchBar
+          value={query}
+          onChange={setQuery}
+          disabled={isLoading || Boolean(error)}
+        />
       </div>
 
       {isLoading && <CatalogSkeleton count={8} isSlowLoad={isSlowLoad} />}
@@ -47,9 +67,18 @@ export function ProductListPage({ repository }) {
         />
       )}
 
-      {!isLoading && !error && products.length > 0 && (
+      {!isLoading && !error && products.length > 0 && filteredProducts.length === 0 && (
+        <StateFeedback
+          title="Sin resultados para tu búsqueda"
+          description={`No se encontraron dispositivos que coincidan con «${trimmedQuery}».`}
+          actionLabel="Limpiar búsqueda"
+          onAction={() => setQuery('')}
+        />
+      )}
+
+      {!isLoading && !error && filteredProducts.length > 0 && (
         <ul className={styles.grid}>
-          {products.map((product) => (
+          {filteredProducts.map((product) => (
             <li key={product.id} className={styles.gridItem}>
               <ProductCard product={product} />
             </li>
