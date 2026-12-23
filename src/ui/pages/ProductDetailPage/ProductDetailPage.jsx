@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { ProductActions } from '../../components/ProductActions/ProductActions.jsx';
 import { ProductDescription } from '../../components/ProductDescription/ProductDescription.jsx';
 import { ProductImage } from '../../components/ProductImage/ProductImage.jsx';
 import { StateFeedback } from '../../components/StateFeedback/StateFeedback.jsx';
@@ -67,6 +68,7 @@ export function ProductDetailPage({ productId, repository }) {
 
           <div className={styles.rightColumn}>
             <ProductDescription product={product} />
+            <ProductActions key={product.id} product={product} />
           </div>
         </div>
       )}
