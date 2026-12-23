@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ProductActions } from '../../components/ProductActions/ProductActions.jsx';
 import { ProductDescription } from '../../components/ProductDescription/ProductDescription.jsx';
@@ -25,7 +26,7 @@ function DetailSkeleton({ isSlowLoad }) {
   );
 }
 
-export function ProductDetailPage({ productId, repository }) {
+export function ProductDetailPage({ productId, repository, onProductLoaded }) {
   const params = useParams();
   const resolvedId = productId ?? params.id;
 
@@ -33,6 +34,12 @@ export function ProductDetailPage({ productId, repository }) {
     id: resolvedId,
     repository,
   });
+
+  useEffect(() => {
+    if (product) {
+      onProductLoaded?.(product);
+    }
+  }, [product, onProductLoaded]);
 
   return (
     <section className={styles.page} aria-label="Detalles del producto">
