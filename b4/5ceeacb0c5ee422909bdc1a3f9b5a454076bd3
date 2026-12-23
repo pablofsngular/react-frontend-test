@@ -1,0 +1,18 @@
+src/state/CartContext.test.jsx
+  h_c89805fee5e5dd 1-80
+src/ui/pages/ProductDetailPage/ProductDetailPage.test.jsx
+  h_c89805fee5e5dd 1-173
+src/ui/pages/ProductListPage/ProductListPage.test.jsx
+  h_c89805fee5e5dd 1-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b45ceeacb0c5ee422909bdc1a3f9b5a454076bd3",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
