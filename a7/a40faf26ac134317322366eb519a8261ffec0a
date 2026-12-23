@@ -1,0 +1,26 @@
+src/App.jsx
+  h_c89805fee5e5dd 2,9
+src/App.test.jsx
+  h_c89805fee5e5dd 2-3,5-6,8-10,21-40,43-49,53-59,61,63-70
+src/AppRoutes.jsx
+  h_c89805fee5e5dd 1-55
+src/test/setupTests.js
+  h_c89805fee5e5dd 5-8
+src/ui/components/Breadcrumbs/Breadcrumbs.jsx
+  h_c89805fee5e5dd 1-74
+src/ui/components/Breadcrumbs/Breadcrumbs.module.css
+  h_c89805fee5e5dd 1-60
+src/ui/pages/ProductDetailPage/ProductDetailPage.jsx
+  h_c89805fee5e5dd 1,29,38-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a7a40faf26ac134317322366eb519a8261ffec0a",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
